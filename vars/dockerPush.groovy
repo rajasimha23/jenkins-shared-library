@@ -3,5 +3,5 @@
 import com.example.Docker
 
 def call(String imageName) {
-    return Docker(this).dockerPush(imageName)
+    return new Docker(this).dockerPush(imageName)
 }

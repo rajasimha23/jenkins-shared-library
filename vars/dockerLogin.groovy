@@ -3,5 +3,5 @@
 import com.example.Docker
 
 def call() {
-    return Docker(this).dockerLogin()
+    return new Docker(this).dockerLogin()
 }
